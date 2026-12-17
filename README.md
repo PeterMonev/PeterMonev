@@ -57,6 +57,7 @@
 **SoftUni — Software Engineering & DevOps**
 
 - [Software Engineering and DevOps](https://softuni.bg/certificates/details/266665/6e758699)
+- [Containers and Cloud](https://softuni.bg/certificates/details/268646/34f4a3fd)
 
 <br/>
 
